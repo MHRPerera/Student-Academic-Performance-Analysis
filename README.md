@@ -63,7 +63,7 @@ GridSearchCV tested 108 parameter combinations using 5-fold cross-validation. Th
 | Model | Accuracy |
 |---|---:|
 | Random Forest | 71.40% |
-| Decision Tree | 58.04% |
+| Decision Tree | 57.41% |
 | Class-Weighted Random Forest | 67.22% |
 | Tuned Random Forest | 71.40% |
 
