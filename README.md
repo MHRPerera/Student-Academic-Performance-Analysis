@@ -114,10 +114,7 @@ The dataset contains an imbalanced distribution of grade categories, which affec
 
 ## Author
 
-**M. H. R. Perera**
-
-BSc (Hons) in Software Engineering  
-COM4303 – Data Science
+**M. H. R. Perera**-2400748 
 
 ## References
 
